@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escudo Tucuju - Apresentação</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app" class="w-screen h-screen bg-neutral-900 flex items-center justify-center overflow-hidden relative">
+      
+        <!-- Presentation Stage -->
+        <div id="presentation-container"
+            class="bg-white relative overflow-hidden flex flex-col transition-transform duration-300">
+            
+            <!-- Slides Container -->
+            <div id="slides-container" class="flex-1 w-full h-full relative">
+                <!-- Slides serão inseridos aqui pelo JavaScript -->
+            </div>
+
+            <!-- Slide Number Overlay -->
+            <div id="slide-number" class="absolute bottom-4 right-6 text-slate-400 text-sm font-medium z-50">
+                Slide 1 / 13
+            </div>
+        </div>
+
+        <!-- Floating Controls -->
+        <div class="fixed bottom-6 left-1/2 transform -translate-x-1/2 bg-black/80 backdrop-blur-md text-white px-6 py-3 rounded-full flex items-center gap-6 shadow-xl z-50 border border-white/10">
+            <button id="prev-btn" 
+                class="hover:text-emerald-400 disabled:opacity-30 transition-colors"
+                title="Anterior">
+                <i class="fas fa-chevron-left text-xl"></i>
+            </button>
+            
+            <span id="control-counter" class="font-mono text-sm min-w-[60px] text-center">
+                1 / 13
+            </span>
+            
+            <button id="next-btn" 
+                class="hover:text-emerald-400 disabled:opacity-30 transition-colors"
+                title="Próximo">
+                <i class="fas fa-chevron-right text-xl"></i>
+            </button>
+            
+            <div class="w-px h-6 bg-gray-600"></div>
+            
+            <button id="fullscreen-btn"
+                class="hover:text-emerald-400 transition-colors"
+                title="Tela Cheia">
+                <i class="fas fa-expand text-xl"></i>
+            </button>
+        </div>
+
+    </div>
+
+    <script src="slides.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
